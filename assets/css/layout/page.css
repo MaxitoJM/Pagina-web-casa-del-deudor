@@ -1,0 +1,126 @@
+.container {
+  width: min(calc(100% - 2rem), var(--container));
+  margin: 0 auto;
+}
+
+.section {
+  padding: 6rem 0;
+}
+
+.section-light {
+  background: transparent;
+}
+
+.section-dark {
+  color: var(--color-white);
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.04), transparent 35%),
+    linear-gradient(180deg, #0d1d19 0%, #112923 100%);
+}
+
+.section-accent {
+  background:
+    linear-gradient(180deg, rgba(215, 155, 45, 0.09), rgba(45, 140, 117, 0.05)),
+    var(--color-surface);
+}
+
+.section-contact {
+  background:
+    linear-gradient(180deg, rgba(16, 43, 38, 0.03), rgba(45, 140, 117, 0.08)),
+    var(--color-surface-muted);
+}
+
+.split-grid,
+.contact-grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.split-grid {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+  align-items: center;
+}
+
+.contact-grid {
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  align-items: start;
+}
+
+.section-copy,
+.hero-copy,
+.contact-panel,
+.form-card {
+  position: relative;
+}
+
+.section-heading {
+  max-width: 760px;
+  margin-bottom: 2.5rem;
+}
+
+.section-heading p,
+.section-copy p {
+  color: var(--color-text-muted);
+  font-size: 1.04rem;
+}
+
+.section-copy {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  width: fit-content;
+  padding: 0.5rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(20, 60, 52, 0.08);
+  color: var(--color-primary-700);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
+  background: var(--color-primary-700);
+  color: var(--color-white);
+  transition: top var(--transition);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 600ms ease,
+    transform 600ms ease;
+}
+
+[data-reveal="left"] {
+  transform: translateX(24px);
+}
+
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: translate(0, 0);
+}

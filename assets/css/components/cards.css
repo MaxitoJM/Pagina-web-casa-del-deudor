@@ -1,0 +1,132 @@
+.highlight-card,
+.stat-card,
+.story-card,
+.service-card,
+.promise-card,
+.process-step,
+.benefit-card,
+.testimonial-card,
+.contact-card,
+.form-card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: var(--shadow-soft);
+}
+
+.highlight-card,
+.stat-card,
+.promise-card,
+.benefit-card,
+.testimonial-card,
+.contact-card {
+  padding: 1.4rem;
+}
+
+.highlight-card strong,
+.stat-card strong,
+.story-card h3,
+.service-card h3,
+.promise-card h3,
+.process-step h3,
+.benefit-card h3,
+.testimonial-card strong,
+.contact-card h3,
+.site-footer h3 {
+  display: block;
+  margin-bottom: 0.45rem;
+}
+
+.highlight-card span,
+.stat-card span,
+.story-card p,
+.service-card p,
+.promise-card p,
+.process-step p,
+.benefit-card p,
+.testimonial-card span,
+.contact-card p,
+.contact-card a,
+.footer-links,
+.footer-bottom {
+  color: var(--color-text-muted);
+}
+
+.story-card {
+  overflow: hidden;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(237, 247, 242, 0.92)),
+    var(--color-white);
+}
+
+.story-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.story-card-copy {
+  padding: 1.5rem;
+}
+
+.service-card {
+  height: 100%;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.08);
+  transition:
+    transform var(--transition),
+    border-color var(--transition),
+    background var(--transition);
+}
+
+.service-card:hover,
+.service-card:focus-within {
+  transform: translateY(-4px);
+  border-color: rgba(242, 186, 84, 0.4);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.service-icon {
+  width: 52px;
+  height: 52px;
+  display: inline-grid;
+  place-items: center;
+  margin-bottom: 1.25rem;
+  border-radius: 18px;
+  background: rgba(242, 186, 84, 0.14);
+}
+
+.service-icon svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: var(--color-accent-400);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.section-dark .section-heading p,
+.section-dark .service-card p {
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.process-step {
+  padding: 1.6rem;
+}
+
+.step-number {
+  display: inline-flex;
+  margin-bottom: 1rem;
+  color: var(--color-primary-700);
+  font-weight: 800;
+  font-size: 0.95rem;
+  letter-spacing: 0.1em;
+}
+
+.testimonial-card p {
+  margin-bottom: 1.25rem;
+  color: var(--color-text);
+  font-size: 1.02rem;
+}

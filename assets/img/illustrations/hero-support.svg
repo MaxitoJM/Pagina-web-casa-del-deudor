@@ -1,0 +1,33 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="url(#bg)"/>
+  <circle cx="978" cy="140" r="108" fill="#F2BA54" fill-opacity="0.18"/>
+  <circle cx="210" cy="172" r="78" fill="#DDEFE7"/>
+  <rect x="120" y="174" width="960" height="560" rx="36" fill="#FCFBF8"/>
+  <rect x="160" y="216" width="420" height="476" rx="28" fill="#EDF7F2"/>
+  <rect x="624" y="216" width="416" height="166" rx="28" fill="#173F36"/>
+  <rect x="624" y="406" width="416" height="286" rx="28" fill="#FFF6E3"/>
+  <rect x="202" y="268" width="232" height="232" rx="28" fill="#D79B2D" fill-opacity="0.18"/>
+  <path d="M312 300C362.258 300 403 340.742 403 391C403 441.258 362.258 482 312 482C261.742 482 221 441.258 221 391C221 340.742 261.742 300 312 300Z" fill="#173F36"/>
+  <path d="M312 326C337.957 326 359 347.043 359 373C359 398.957 337.957 420 312 420C286.043 420 265 398.957 265 373C265 347.043 286.043 326 312 326Z" fill="#F8FBF9"/>
+  <path d="M248 457C260.862 426.074 284.51 406 312 406C339.49 406 363.138 426.074 376 457V474H248V457Z" fill="#F2BA54"/>
+  <rect x="462" y="272" width="72" height="16" rx="8" fill="#C6DDD4"/>
+  <rect x="462" y="308" width="84" height="16" rx="8" fill="#C6DDD4"/>
+  <rect x="210" y="548" width="314" height="18" rx="9" fill="#BED6CD"/>
+  <rect x="210" y="586" width="264" height="18" rx="9" fill="#D7E8E1"/>
+  <rect x="210" y="624" width="210" height="18" rx="9" fill="#D7E8E1"/>
+  <rect x="664" y="252" width="134" height="20" rx="10" fill="#F5D593"/>
+  <rect x="664" y="300" width="216" height="16" rx="8" fill="#B8D3C9"/>
+  <rect x="664" y="332" width="188" height="16" rx="8" fill="#B8D3C9"/>
+  <rect x="664" y="450" width="158" height="20" rx="10" fill="#1C5A4D"/>
+  <rect x="664" y="500" width="222" height="18" rx="9" fill="#8AA89F"/>
+  <rect x="664" y="538" width="188" height="18" rx="9" fill="#8AA89F"/>
+  <rect x="664" y="576" width="246" height="18" rx="9" fill="#8AA89F"/>
+  <rect x="926" y="452" width="72" height="200" rx="20" fill="#D79B2D" fill-opacity="0.18"/>
+  <path d="M962 484L983.748 528.071L1032.38 535.134L997.189 569.429L1005.5 617.866L962 595L918.5 617.866L926.811 569.429L891.618 535.134L940.252 528.071L962 484Z" fill="#D79B2D"/>
+  <defs>
+    <linearGradient id="bg" x1="95" y1="92" x2="1117" y2="792" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8F3E8"/>
+      <stop offset="1" stop-color="#E5F1EC"/>
+    </linearGradient>
+  </defs>
+</svg>

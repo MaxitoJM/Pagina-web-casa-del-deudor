@@ -1,0 +1,10 @@
+{
+  "name": "casa-del-deudor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web estatico de Casa del Deudor",
+  "scripts": {
+    "dev": "python -m http.server 5500",
+    "start": "python -m http.server 5500"
+  }
+}

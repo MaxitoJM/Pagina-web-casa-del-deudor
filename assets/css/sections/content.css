@@ -1,0 +1,47 @@
+.services-grid,
+.promise-grid,
+.process-grid,
+.benefits-grid,
+.testimonials-grid,
+.contact-cards,
+.footer-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.services-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.promise-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.section-promise {
+  position: relative;
+}
+
+.section-promise::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 14rem;
+  background: linear-gradient(180deg, rgba(255, 241, 215, 0.75), transparent);
+  pointer-events: none;
+}
+
+.section-promise .container {
+  position: relative;
+}
+
+.process-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.benefits-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.testimonials-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}

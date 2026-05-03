@@ -1,0 +1,108 @@
+.contact-panel {
+  padding: 2rem;
+  border-radius: 36px;
+  color: var(--color-white);
+  background:
+    radial-gradient(circle at top right, rgba(242, 186, 84, 0.2), transparent 16rem),
+    linear-gradient(160deg, #133028, #1b5a4c);
+  box-shadow: var(--shadow-strong);
+}
+
+.contact-panel p,
+.contact-panel .contact-card p,
+.contact-panel .contact-card a {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.contact-panel .eyebrow {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--color-white);
+}
+
+.contact-cards {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 1.75rem;
+}
+
+.contact-card {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.form-card {
+  padding: 2rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.form-group {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.form-group label {
+  font-weight: 700;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border: 1px solid rgba(16, 43, 38, 0.12);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text);
+  transition:
+    border-color var(--transition),
+    box-shadow var(--transition),
+    transform var(--transition);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: rgba(28, 90, 77, 0.52);
+  box-shadow: 0 0 0 5px rgba(28, 90, 77, 0.08);
+}
+
+.form-group input[aria-invalid="true"],
+.form-group textarea[aria-invalid="true"] {
+  border-color: var(--color-danger);
+}
+
+.field-error {
+  min-height: 1.2em;
+  color: var(--color-danger);
+  font-size: 0.86rem;
+}
+
+.form-disclaimer {
+  margin-top: 0.4rem;
+  color: var(--color-text-muted);
+  font-size: 0.92rem;
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.form-status {
+  min-height: 1.5em;
+  color: var(--color-text-muted);
+}
+
+.form-status.is-success {
+  color: var(--color-primary-800);
+}
+
+.form-status.is-error {
+  color: var(--color-danger);
+}

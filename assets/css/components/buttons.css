@@ -1,0 +1,46 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 58px;
+  padding: 0.95rem 1.6rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-weight: 800;
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition),
+    background var(--transition),
+    color var(--transition),
+    border-color var(--transition);
+}
+
+.button:hover,
+.button:focus-visible {
+  transform: translateY(-2px);
+}
+
+.button-primary {
+  background: linear-gradient(135deg, var(--color-accent-500) 0%, var(--color-accent-400) 100%);
+  color: var(--color-primary-900);
+  box-shadow: 0 20px 45px rgba(215, 155, 45, 0.28);
+}
+
+.button-secondary {
+  border-color: rgba(16, 43, 38, 0.14);
+  background: rgba(255, 255, 255, 0.82);
+  color: var(--color-primary-900);
+}
+
+.button-consulta {
+  position: relative;
+}
+
+.button-consulta::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: inherit;
+  border: 1px solid rgba(215, 155, 45, 0.35);
+  opacity: 0.8;
+}
